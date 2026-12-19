@@ -2,7 +2,7 @@
   font-family: "Architects Daughter", cursive; font-weight: 400; font-style: normal;
 }
 #me{
-  
+  border-radius:20px;
   border: solid black;
   border-width: 06px;
 }
@@ -14,12 +14,8 @@ html{
   background-color:#e7e8b5;
   
 }
-footer{
-  display:flex;
-  flex-direction: column;
-  align-items:center;
-}
-div{
+
+#\31 01{
   display:flex;
   gap: 20px;
   align-items:center;
@@ -34,4 +30,25 @@ body{
 }
 main{
   flex:1;
+}
+footer{
+  display:flex;
+  padding:10px;
+  position:fixed;
+  bottom:20px;
+  left:0;
+  width:100%;
+  align-items:center;
+  justify-content:center;
+}
+#\31 02{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  height:80px;
+  width:320px;
+  background-color: skyblue;
+  border-radius:100px;
+  margin-t
 }
